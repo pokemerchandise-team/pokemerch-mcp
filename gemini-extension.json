@@ -1,0 +1,10 @@
+{
+  "name": "pokemerch",
+  "version": "1.0.0",
+  "description": "Search Pokémon cards, promo printings and sealed releases. Compare 16 US and Japan price indexes.",
+  "mcpServers": {
+    "pokemerch": {
+      "httpUrl": "https://mcp.pokemerchandise.com/mcp"
+    }
+  }
+}
