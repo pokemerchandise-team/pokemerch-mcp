@@ -1,0 +1,6 @@
+{
+  "metadata":{"description":"Official PokeMerch catalog and price index tools for Claude Code."},
+  "name":"pokemerch-tools",
+  "owner":{"name":"PokeMerchandise Labs LLP","email":"support@pokemerchandise.com"},
+  "plugins":[{"name":"pokemerch","source":"./","description":"Search Pokémon releases and read 16 public PokeMerch indexes."}]
+}
