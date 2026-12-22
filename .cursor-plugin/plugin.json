@@ -1,0 +1,21 @@
+{
+  "name": "pokemerch",
+  "version": "1.0.0",
+  "description": "Search Pokémon cards, promo printings and sealed releases. Compare 16 US and Japan price indexes.",
+  "author": {
+    "name": "PokeMerchandise Labs LLP",
+    "email": "support@pokemerchandise.com"
+  },
+  "homepage": "https://pokemerchandise.com",
+  "repository": "https://github.com/pokemerchandise-team/pokemerch-mcp",
+  "keywords": [
+    "pokemon",
+    "tcg",
+    "catalog",
+    "collectibles",
+    "mcp"
+  ],
+  "displayName": "PokeMerch",
+  "logo": "assets/mark.png",
+  "mcpServers": "./.mcp.json"
+}
